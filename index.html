@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dinç — Gizlilik Politikası</title>
-<meta name="description" content="Dinç antrenman takip uygulamasının gizlilik politikası.">
+<meta name="description" content="Dinç antrenman takip uygulamasının gizlilik politikası, KVKK aydınlatma metni ve açık rıza metni.">
 <style>
   :root {
     --bg: #ffffff; --fg: #17171a; --muted: #5b5b66; --line: #e4e4ea;
@@ -31,6 +31,8 @@
   li { margin: 6px 0; }
   a { color: var(--accent); }
   nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 15px; margin: 0 0 8px; }
+  .doc { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .doc > h2:first-child { font-size: 24px; line-height: 1.25; margin-top: 24px; }
   footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
            color: var(--muted); font-size: 14px; }
 </style>
@@ -41,54 +43,63 @@
     <div class="logo" aria-hidden="true">D</div>
     <h1>Dinç Gizlilik Politikası</h1>
   </header>
-  <p class="meta">Yürürlük tarihi: 15 Ekim 2026 · Güncelleme: 8 Kasım 2026</p>
-  <nav><a href="hesap-sil.html">Hesabımı nasıl silerim?</a></nav>
+  <p class="meta">Yürürlük tarihi: 25 Kasım 2026</p>
+  <nav>
+    <a href="#kvkk">KVKK Aydınlatma Metni</a>
+    <a href="#acik-riza">Açık Rıza</a>
+    <a href="hesap-sil.html">Hesabımı nasıl silerim?</a>
+  </nav>
 
   <p>Dinç, Çağrı Çelikkol tarafından geliştirilen bir antrenman takip uygulamasıdır. Bu politika hangi bilgilerin işlendiğini, nerede durduğunu ve kimlerin görebildiğini açıklar.</p>
 
-  <p class="summary"><strong>Kısaca:</strong> Hesap açmadan kullanırsan tüm bilgilerin yalnızca telefonunda kalır. Hesap açarsan antrenmanların ve rutinlerin hesabına yedeklenir; vücut ölçülerin ve profil bilgilerin yine yalnızca telefonunda kalır. Reklam ve analitik yoktur; verilerin satılmaz.</p>
+  <p class="summary"><strong>Kısaca:</strong> Hesap açmadan kullanırsan tüm bilgilerin telefonunda kalır; Dinç'in sunucusuna hiçbir şey gönderilmez. Hesap açarsan antrenmanların ve rutinlerin hesabına yedeklenir; vücut ölçülerin ve profil bilgilerin yine sunucuya gönderilmez. Telefonunun kendi yedeklemesi (Android yedeği) açıksa uygulama verilerin Google hesabındaki cihaz yedeğine de girer. Reklam ve analitik yoktur; verilerin satılmaz.</p>
 
   <h2>1. Hesapsız kullanım</h2>
-  <p>Girdiğin profil bilgileri (cinsiyet, doğum tarihi, boy), vücut ölçüleri ve antrenman kayıtları yalnızca telefonundaki uygulama veritabanında tutulur. Biz bunlara erişemeyiz. Uygulamayı silersen hepsi silinir.</p>
+  <p>Girdiğin profil bilgileri (cinsiyet, doğum tarihi, boy), vücut ölçüleri ve antrenman kayıtları telefonundaki uygulama veritabanında tutulur ve Dinç'in sunucusuna gönderilmez. Biz bunlara erişemeyiz. Uygulamayı silersen telefondaki kopyaları silinir.</p>
+  <p><strong>Telefonunun kendi yedeği:</strong> Telefonunun kendi yedeklemesi (Android yedeği) açıksa uygulama verilerin, vücut ölçülerin dahil, Google hesabındaki cihaz yedeğine de girer. Bu yedek senin Google hesabında, telefonunun ayarlarına göre tutulur ve yedekleme ayarlarına göre Google tarafından saklanır; Dinç bu yedeğe erişemez ve veri sorumlusu bu yedeğe taraf değildir. Yedeklemeyi kapatabilir ya da yedekteki kopyayı telefonunun ayarlarından silebilirsin. Hesap oturumun bu yedeğe girmez.</p>
 
   <h2>2. Hesap açarsan işlenen bilgiler</h2>
   <ul>
-    <li><strong>Hesap bilgileri:</strong> e-posta adresin ve uygulamada görünen adın. Giriş, e-postana gelen tek kullanımlık kodla yapılır; şifre tutulmaz.</li>
+    <li><strong>Hesap bilgileri:</strong> e-posta adresin ve uygulamada görünen adın. Giriş, e-postana gelen tek kullanımlık kodla ya da Google hesabınla yapılır; şifre tutulmaz. Google ile girersen Google hesabındaki e-posta adresin ve adın alınır; ad yalnızca kaydedersen görünen adın olur, profil fotoğrafın alınmaz. Aynı e-posta adresiyle kodla ya da Google ile girmen aynı hesabı açar.</li>
     <li><strong>Aydınlatma onayı:</strong> hesap açarken bu metni okuduğunu işaretlersin; işaretlediğin metnin sürümü ve tarihi hesabında saklanır.</li>
     <li><strong>Eşitlenen antrenman verileri:</strong> rutinler, antrenmanlar, egzersizler, setler, ağırlık ve tekrarlar, RIR değerleri, kardiyo süreleri ve antrenman notların.</li>
     <li><strong>Bildirim bilgileri:</strong> salon bildirimlerini alabilmen için telefonunun bildirim kimliği (push token), cihaz platformu (Android/iOS) ve bildirim tercihlerin.</li>
     <li><strong>Teknik bilgiler:</strong> sunucuya her bağlantıda IP adresin ve bağlantı zamanı güvenlik kayıtlarına düşer.</li>
   </ul>
-  <p><strong>Eşitlenmeyenler:</strong> vücut ölçüleri (kilo, yağ oranı, çevre ölçüleri), profil bilgileri ve uygulama ayarları. Bunlar yalnızca telefonunda kalır.</p>
+  <p><strong>Eşitlenmeyenler:</strong> vücut ölçüleri (kilo, yağ oranı, çevre ölçüleri), profil bilgileri ve uygulama ayarları. Bunlar sunucuya gönderilmez; telefonunda (telefonunun kendi yedeklemesi açıksa cihaz yedeğinde de) kalır.</p>
 
   <h2>3. Salona katılırsan</h2>
   <p>Salon koduyla bir spor salonuna katılırsan salon üyeliğin (salon, rolün, üyelik bitiş tarihin, katılım tarihin) ve grup derslerine katılım bildirimlerin kaydedilir. Bu bilgileri salonun yöneticileri ve hocaları görebilir. Bir derse katılacağını söylersen diğer üyeler yalnızca kişi sayısını görür; adını yalnızca salonun yöneticileri ve hocaları görür.</p>
-  <p>Salon duyurularını ve senin katılacağın derslerdeki iptal ve değişiklikleri telefon bildirimi olarak alırsın; bunları Ayarlar'dan kapatabilirsin.</p>
+  <p>Salon duyurularını ve senin katılacağın derslerdeki iptal ve değişiklikleri telefon bildirimi olarak alırsın; bunları Profil → Bildirimler'den kapatabilirsin.</p>
   <p>Salon yöneticisi salonun logosunu yükleyebilir; logolar herkese açık bir adreste saklanır ve kişisel veri içermemelidir.</p>
   <p>Salon girişinde QR okutursan giriş ve çıkış saatlerin kaydedilir; salon yöneticisi ve izin verdiğin hocan görebilir. Diğer üyeler yalnızca salondaki toplam kişi sayısını görür.</p>
-  <p>Bir hoca seni öğrencisi olarak eklemek isterse telefonunda izin istenir. İzin verirsen hocan yalnızca salona geldiğin günleri ve salonda kaldığın süreyi görür; kaldırdığın ağırlıkları, setlerini ve vücut ölçülerini göremez. Hocan sana program atayabilir. İzni istediğin an geri alabilirsin.</p>
+  <p>Bir hoca seni öğrencisi olarak eklemek isterse telefonunda izin istenir. İzin verirsen hocan yalnızca salona geldiğin günleri ve salonda kaldığın süreyi görür; kaldırdığın ağırlıkları, setlerini ve vücut ölçülerini göremez. Hocan sana program atayabilir. İzni istediğin an Profil → Gizlilik ve hesap → Hocalarım'dan geri alabilirsin.</p>
   <p>Salona geri bildirim gönderirsen metin ve eklediğin fotoğraf salon yönetimine iletilir. "İsmim gizli kalsın" seçersen yönetim kim yazdığını görmez. Hesabını silersen gönderdiğin geri bildirimler salonda kalır, ancak seninle bağı kaldırılır.</p>
   <p>Salon üyeliğine ilişkin ayrıntılar için salonun aydınlatma metnine bak.</p>
 
   <h2>4. Bilgilerin nerede saklanır ve kimler işler</h2>
   <ul>
     <li><strong>Supabase Inc.:</strong> Hesap, eşitlenen antrenmanlar, salon üyeliği, salon girişleri, hoca–öğrenci bağları, salon programları, geri bildirimler ve fotoğrafları, bildirim bilgileri ve salon logoları Supabase'in Frankfurt (Avrupa Birliği) sunucularında saklanır. Bu, yurt dışına aktarım sayılır.</li>
-    <li><strong>Google:</strong> Giriş kodları Gmail üzerinden e-postana gönderilir. Android'de telefon bildirimleri Google'ın Firebase Cloud Messaging hizmetiyle iletilir; bu sırada bildirim kimliği ve bildirim metni Google'ın sunucularından geçer.</li>
+    <li><strong>Google:</strong> Giriş kodları Gmail üzerinden e-postana gönderilir. Google ile girersen kimliğin Google tarafından doğrulanır; Google hesabındaki e-posta adresin ve adın uygulamaya iletilir. Android'de telefon bildirimleri Google'ın Firebase Cloud Messaging hizmetiyle iletilir; bu sırada bildirim kimliği ve bildirim metni Google'ın sunucularından geçer.</li>
     <li><strong>Expo (650 Industries, Inc., ABD):</strong> Uygulama açılışta güncelleme olup olmadığını kontrol eder; bu istekte uygulama sürümü, platform bilgisi ve IP adresin iletilir. Telefon bildirimleri de Expo'nun bildirim hizmeti üzerinden gönderilir; bu sırada bildirim kimliği ve bildirim metni iletilir. Antrenman verisi iletilmez.</li>
     <li><strong>GitHub:</strong> Egzersiz görselleri GitHub sunucularından indirilir.</li>
   </ul>
+  <p><strong>Paylaşım kartı:</strong> Antrenman ya da rekor kartı telefonunda oluşturulur ve Dinç'in sunucusuna gönderilmez. Kartta adın, e-posta adresin ya da hesap kimliğin yer almaz; kartı nerede paylaşacağını sen seçersin.</p>
+  <p><strong>Uygulamayı değerlendirme:</strong> Uygulama bazen Google Play'in kendi değerlendirme penceresini açar. Puanın ve yorumun doğrudan Google Play'e gider; Dinç'e iletilmez.</p>
 
-  <h2>5. Güvenlik</h2>
-  <p>Sunucuyla tüm bağlantılar şifrelidir. Sunucudaki her kayıt sahibine bağlıdır ve erişim kuralları bir kullanıcının başkasının verisini görmesini engeller. Uygulamanın yedek dosyaları şifrelenmez; yedek aldığında dosyayı güvendiğin bir yerde sakla.</p>
+  <h2>5. Güvenlik ve yedek dosyaları</h2>
+  <p>Sunucuyla tüm bağlantılar şifrelidir. Sunucudaki her kayıt sahibine bağlıdır ve erişim kuralları bir kullanıcının başkasının verisini görmesini engeller. Hesap oturumun telefonunda şifreli depoda tutulur.</p>
+  <p>Yedek dosyası şifrelenmez; nereye kaydedeceğini ya da kiminle paylaşacağını sen seçersin. Güvendiğin bir yerde sakla.</p>
 
   <h2>6. Saklama süresi</h2>
   <p>Hesabını silene kadar saklanır. Telefonda sildiğin bir antrenman, diğer cihazlarında da silinebilmesi için sunucuda "silindi" işaretiyle tutulur. Hesabını sildiğinde hesabın, salon üyeliğin, salon girişlerin, hoca bağların, bildirim bilgilerin ve sunucudaki tüm antrenman verilerin kalıcı olarak silinir; varsa sunucu yedeklerinden en geç 30 gün içinde silinir.</p>
+  <p>Telefondaki veriler sen silene veya uygulamayı kaldırana kadar cihazında kalır. Telefonunun kendi yedeğindeki kopya, yedekleme ayarlarına göre Google tarafından saklanır ve telefonunun ayarlarından silinebilir.</p>
 
   <h2>7. İzinler</h2>
   <ul>
     <li><strong>Bildirimler:</strong> dinlenme süresi, ders hatırlatmaları, salon duyuruları ve ders değişiklikleri için.</li>
     <li><strong>Tam zamanlı alarm (Android):</strong> dinlenme süresi bildiriminin zamanında gelmesi için.</li>
-    <li><strong>Fotoğraf seçme:</strong> salon yöneticisi logo yüklerken ya da sen geri bildirime fotoğraf eklerken, sistemin fotoğraf seçicisiyle seçilen tek görsel. Uygulama galerine toplu erişmez.</li>
+    <li><strong>Fotoğraf seçme:</strong> salon yöneticisi logo yüklerken ya da sen geri bildirime fotoğraf eklerken, sistemin fotoğraf seçicisiyle seçtiğin tek görsel. Uygulama galerine erişmez.</li>
     <li><strong>Kamera:</strong> yalnızca "Salona giriş"e bastığında, salon girişindeki QR kodu okumak için açılır; görüntü kaydedilmez, hiçbir yere gönderilmez.</li>
   </ul>
   <p>Uygulama konum, mikrofon veya rehbere erişmez.</p>
@@ -96,7 +107,7 @@
   <h2>8. Hakların</h2>
   <ul>
     <li>Verilerini uygulama içinden düzenleyebilir, silebilir ve yedek alarak dışa aktarabilirsin.</li>
-    <li><strong>Ayarlar → Hesap ve salon → Hesabımı sil</strong> ile hesabını ve sunucudaki verilerini kalıcı olarak silebilirsin. Uygulamaya erişemiyorsan <a href="hesap-sil.html">bu sayfadaki</a> yolu izle.</li>
+    <li><strong>Profil → Gizlilik ve hesap → Hesabımı sil</strong> ile hesabını ve sunucudaki verilerini kalıcı olarak silebilirsin. Uygulamaya erişemiyorsan <a href="hesap-sil.html">bu sayfadaki</a> yolu izle.</li>
     <li>KVKK kapsamındaki diğer hakların için <a href="mailto:dinc.destekk@gmail.com">dinc.destekk@gmail.com</a> adresine yaz; talepler en geç 30 gün içinde ücretsiz yanıtlanır.</li>
   </ul>
 
@@ -108,6 +119,24 @@
 
   <h2>11. İletişim</h2>
   <p>Çağrı Çelikkol — <a href="mailto:dinc.destekk@gmail.com">dinc.destekk@gmail.com</a></p>
+
+  <section class="doc" id="kvkk">
+    <h2>KVKK Aydınlatma Metni</h2>
+    <p><strong>Veri sorumlusu:</strong> Çağrı Çelikkol, <a href="mailto:dinc.destekk@gmail.com">dinc.destekk@gmail.com</a></p>
+    <p><strong>İşlenen veriler:</strong> Profil bilgileri (cinsiyet, doğum tarihi, boy), vücut ölçüleri (kilo, yağ oranı, çevre ölçüleri), antrenman kayıtları ve notlar. Hesap açarsan ayrıca e-posta adresin, görünen adın (Google ile girersen Google hesabındaki adın ve e-posta adresin), bildirim kimliğin ve bildirim tercihlerin; salona katılırsan salon üyeliğin ve ders katılımların. Kilo ve vücut ölçüleri, KVKK md. 6 kapsamında sağlık verisi olarak değerlendirilebilecek özel nitelikli kişisel verilerdir.</p>
+    <p><strong>İşleme amacı:</strong> Antrenmanlarını kaydetmen, ilerlemeni grafik ve istatistiklerle görmen ve vücut ölçülerini takip etmen; hesap açarsan antrenmanlarının eşitlenmesi, salon üyeliği, ders programı ve salon bildirimleri.</p>
+    <p><strong>Toplama yöntemi ve hukuki sebep:</strong> Veriler, uygulamaya senin girdiğin bilgilerden elde edilir; Google ile girersen adın ve e-posta adresin, senin izninle Google hesabından alınır. Genel nitelikli veriler, kullandığın hizmetin sunulması için gerekli olmasına (md. 5/2-c) dayanır. Sağlık verisi sayılabilecek vücut ölçüleri yalnızca açık rızana (md. 6/2) dayanılarak cihazında işlenir; Dinç'in sunucusuna gönderilmez. Telefonunun kendi yedeklemesi açıksa uygulama verilerinle birlikte Google hesabındaki cihaz yedeğine de girer. Rıza vermezsen bu alanları kullanmadan uygulamanın geri kalanını kullanmaya devam edebilirsin.</p>
+    <p><strong>Aktarım:</strong> Hesapsız kullanımda Dinç verilerini hiçbir kişi ya da kuruluşa aktarmaz. Telefonunun kendi yedeklemesi açıksa yedek, senin Google hesabında, telefonunun ayarlarına göre tutulur; veri sorumlusu bu yedeğe taraf değildir. Hesap açarsan hesap ve eşitlenen antrenman verilerin Supabase Inc.'in Frankfurt (Avrupa Birliği) sunucularında saklanır; e-postalar Google (Gmail) üzerinden iletilir, Google ile girişte kimliğin Google tarafından doğrulanır; Android bildirimleri Google (Firebase Cloud Messaging) ve Expo (ABD) üzerinden iletilir. Bunlar yurt dışına aktarım sayılır; ayrıntılar Gizlilik Politikası'nda. Uygulama güncelleme kontrolünde Expo'ya yalnızca uygulama sürümü, platform bilgisi ve IP adresi ulaşır. Yedek dosyasını paylaşmak senin tercihindir; veri sorumlusu bu aktarıma taraf değildir.</p>
+    <p><strong>Saklama süresi:</strong> Telefondaki veriler sen silene veya uygulamayı kaldırana kadar cihazında kalır. Sunucudaki veriler hesabını silene kadar saklanır; hesap silinince sunucu yedeklerinden de en geç 30 gün içinde silinir. Telefonunun kendi yedeğindeki kopya, yedekleme ayarlarına göre Google tarafından saklanır ve telefonunun ayarlarından silinebilir.</p>
+    <p><strong>Hakların (KVKK md. 11):</strong> Verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, işleme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, şartları oluştuğunda silinmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, otomatik sistemlerle analiz sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme haklarına sahipsin. Bu hakların çoğunu uygulama içinden doğrudan kullanabilirsin (düzenleme, silme, dışa aktarma, Hesabımı sil). Diğer talepler için <a href="mailto:dinc.destekk@gmail.com">dinc.destekk@gmail.com</a> adresine yazabilirsin; talepler en geç 30 gün içinde ücretsiz yanıtlanır.</p>
+  </section>
+
+  <section class="doc" id="acik-riza">
+    <h2>Açık Rıza</h2>
+    <p><strong>Vücut ölçülerinin işlenmesine açık rıza</strong></p>
+    <p class="summary">Kilo, yağ oranı ve çevre ölçülerimin, ilerlememi takip edebilmem amacıyla cihazımda (telefonumun kendi yedeklemesi açıksa Google hesabımdaki cihaz yedeğinde de) saklanarak işlenmesine, Aydınlatma Metni'ni okuyarak açık rıza veriyorum. Bu rızayı istediğim zaman Profil → Gizlilik ve hesap'tan geri alabileceğimi biliyorum.</p>
+    <p>Rızayı uygulamada bu metni okuyup "Onaylıyorum" kutusunu işaretleyerek verirsin. Rıza vermezsen vücut ölçüsü alanlarını kullanmadan uygulamanın geri kalanını kullanmaya devam edebilirsin.</p>
+  </section>
 
   <footer>Dinç · Antrenman takip uygulaması</footer>
 </main>
